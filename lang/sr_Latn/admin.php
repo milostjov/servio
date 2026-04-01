@@ -1,0 +1,35 @@
+﻿<?php
+
+return [
+    'subtitle' => 'Administracija rezervacija i IPS plaćanja',
+    'operations' => 'Operativa',
+    'catalog' => 'Katalog i lokacije',
+    'users' => 'Korisnici',
+    'services' => 'Usluge',
+    'workweek' => 'Radna nedelja',
+    'blocked_periods' => 'Blokade',
+    'bookings' => 'Rezervacije',
+    'payments' => 'Plaćanja',
+    'cities' => 'Gradovi',
+    'municipalities' => 'Opštine',
+    'payment_recipients' => 'Primaoci',
+    'service_admins' => 'Servisni admini',
+    'dashboard_title' => 'Admin Dashboard',
+    'dashboard_heading' => 'Admin pregled',
+    'dashboard_text' => 'Operativni panel za usluge, lokacije, radne nedelje, rezervacije i IPS plaćanja.',
+    'stats' => [
+        'services' => 'Usluge',
+        'workweek' => 'Radna nedelja',
+        'bookings' => 'Rezervacije',
+        'awaiting_payment' => 'Čeka uplatu',
+        'paid' => 'Plaćeno',
+    ],
+    'payment_recipient_account_hint' => 'Unesi račun u kratkom obliku 150-111-65 ili u punom 18-cifrenom formatu. Sistem ga prikazuje u kratkom obliku, a IPS kod koristi puni broj bez crtica.',
+    'quick_links' => [
+        'payment_recipients' => 'Primaoci uplata',
+        'services' => 'Pregled usluga',
+        'workweek' => 'Radna nedelja',
+        'bookings' => 'Pregled rezervacija',
+        'payments' => 'Pregled plaćanja',
+    ],
+];
